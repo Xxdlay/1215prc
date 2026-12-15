@@ -1,0 +1,71 @@
+--DROP TABLE Student;
+CREATE TABLE Student(
+	Id INT IDENTITY(1,1) PRIMARY KEY,
+	classroom VARCHAR(3) NOT NULL,
+	StudentName VARCHAR(50) NOT NULL,
+	SecondName VARCHAR(50) NOT NULL,
+	grade VARCHAR(2) NOT NULL,
+	age VARCHAR(2) NOT NULL,
+	sport VARCHAR(50) NOT NULL,
+	dadName VARCHAR(50) NOT NULL,
+	momName VARCHAR(50) NOT NULL,
+	CreateDate DATE DEFAULT GETDATE()
+);
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('121', 'Maximka', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('121', 'sasha', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('221', 'nikita', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('532', 'oleg', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('564', 'vasily', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('211', 'nikita', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('432', 'martin', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('121', 'maxim', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('121', 'eugen', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+INSERT INTO Student(classroom, StudentName, SecondName, grade, age, sport, dadName, momName)
+VALUES('121', 'gena', 'Maximkin', '4', '10', 'football', 'Eugen', 'Maria');
+
+ALTER TABLE Student ADD Email NVARCHAR(50) NULL,
+Phone NVARCHAR(50) NULL,
+Score NVARCHAR(50) NULL;
+
+UPDATE Student
+SET classroom = 123, grade = 8, age = 13, momName = 'Olena'
+WHERE StudentName = 'sasha'
+
+UPDATE Student
+SET classroom = 123, grade = 8, age = 13, momName = 'Olena'
+WHERE StudentName = 'oleg'
+
+UPDATE Student
+SET classroom = 123, grade = 8, age = 13, momName = 'Olena'
+WHERE StudentName = 'eugen'
+
+--all
+SELECT *
+FROM Student;
+
+--3
+SELECT Id, StudentName, SecondName
+FROM Student;
+
+--5
+SELECT Id, StudentName, SecondName, classroom, sport
+FROM Student;
